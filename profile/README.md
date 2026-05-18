@@ -56,7 +56,7 @@ Khi không bận fix bug, tụi mình hay làm mấy thứ "vô tri" nhưng nhì
 
 ### 📱 Sản phẩm chính thức
 
-[**LearningVN**](https://learningvn.com) — ứng dụng học lập trình AI-powered đa nền tảng, build bằng SwiftUI (iOS), Kotlin (Android), và React/Vite (web). Backend chạy trên Supabase. Mục tiêu: giúp người Việt học code nhanh hơn, ít đau khổ hơn.
+[**LearningVN**](https://learningvn.com) — ứng dụng học lập trình AI-powered đa nền tảng, build bằng SwiftUI (iOS), Kotlin (Android), và React/Vite (web). Mục tiêu: giúp người Việt học code nhanh hơn, ít đau khổ hơn.
 
 ---
 
