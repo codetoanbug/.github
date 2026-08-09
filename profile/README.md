@@ -17,14 +17,14 @@
 
 ## 👋 Hi there
 
-Tụi mình là **Code Toàn Bug** — một góc nhỏ trên Internet dành cho dev Việt Nam, đặc biệt là Gen Z mới chập chững vào nghề. Ở đây không có "best practice" hay "clean code" gì cao siêu, chỉ có:
+Tụi mình là **Code Toàn Bug** - một góc nhỏ trên Internet dành cho dev Việt Nam, đặc biệt là Gen Z mới chập chững vào nghề. Ở đây không có "best practice" hay "clean code" gì cao siêu, chỉ có:
 
 - 🐛 Code có bug, nhưng giấu khéo (production không ai phát hiện ra là được)
 - 📚 Tài liệu học lập trình **miễn phí** bằng tiếng Việt
 - 😂 Truyện ngắn, webtoon, TikTok về đời lập trình viên
 - 🚀 Một số project nhỏ vui vui làm cuối tuần khi rảnh
 
-> *"It works on my machine"* — câu thần chú quốc dân của tụi mình.
+> *"It works on my machine"* - câu thần chú quốc dân của tụi mình.
 
 ---
 
@@ -47,16 +47,16 @@ Mục tiêu lớn nhất: giúp các bạn dev Việt **không phải trả ti�
 
 Khi không bận fix bug, tụi mình hay làm mấy thứ "vô tri" nhưng nhìn vui mắt:
 
-- 💘 [heart_of_love](https://github.com/codetoanbug/heart_of_love) — animation trái tim cho ngày deadline
-- 🌹 [LoveMeValentine](https://github.com/codetoanbug/LoveMeValentine) — Valentine không có người yêu thì có HTML
-- 🎆 [Happy_new_year_2026](https://github.com/codetoanbug/Happy_new_year_2026) — chúc mừng năm mới bằng CSS
-- 🕯️ [funny_candle_animation](https://github.com/codetoanbug/funny_candle_animation) — ngọn nến lung linh
-- 🔐 [animated_login_form](https://github.com/codetoanbug/animated_login_form) — login form đẹp hơn cả crush
-- 🚗 [car_showroom](https://github.com/codetoanbug/car_showroom) — showroom xe bằng HTML/CSS
+- 💘 [heart_of_love](https://github.com/codetoanbug/heart_of_love) - animation trái tim cho ngày deadline
+- 🌹 [LoveMeValentine](https://github.com/codetoanbug/LoveMeValentine) - Valentine không có người yêu thì có HTML
+- 🎆 [Happy_new_year_2026](https://github.com/codetoanbug/Happy_new_year_2026) - chúc mừng năm mới bằng CSS
+- 🕯️ [funny_candle_animation](https://github.com/codetoanbug/funny_candle_animation) - ngọn nến lung linh
+- 🔐 [animated_login_form](https://github.com/codetoanbug/animated_login_form) - login form đẹp hơn cả crush
+- 🚗 [car_showroom](https://github.com/codetoanbug/car_showroom) - showroom xe bằng HTML/CSS
 
 ### 📱 Sản phẩm chính thức
 
-[**LearningVN**](https://learningvn.com) — ứng dụng học lập trình AI-powered đa nền tảng, build bằng SwiftUI (iOS), Kotlin (Android), và React/Vite (web). Mục tiêu: giúp người Việt học code nhanh hơn, ít đau khổ hơn.
+[**LearningVN**](https://learningvn.com) - ứng dụng học lập trình AI-powered đa nền tảng, build bằng SwiftUI (iOS), Kotlin (Android), và React/Vite (web). Mục tiêu: giúp người Việt học code nhanh hơn, ít đau khổ hơn.
 
 ---
 
